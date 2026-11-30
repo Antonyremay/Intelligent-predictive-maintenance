@@ -40,6 +40,8 @@ The raw dataset is maintained locally and excluded from Git tracking.
 
 - **Programming Language:** Python
 - **Data Manipulation:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
 - **Development Environment:** Jupyter Notebook, VS Code, Anaconda
 - **Version Control:** Git and GitHub
 
@@ -60,9 +62,7 @@ The project is organized into ten phases:
 
 ## Current Progress
 
-**Phase 1 – Project Setup and Data Understanding**
-
-Work completed so far:
+### Phase 1 – Project Setup and Data Understanding
 
 - Loaded the FD001 training and test datasets.
 - Assigned descriptive names to all 26 columns.
@@ -72,6 +72,29 @@ Work completed so far:
 - Loaded the test RUL file.
 - Verified that the number of test engines matches the number of RUL records.
 - Configured the local Git repository and connected it to GitHub.
+
+### Phase 2 – Exploratory Data Analysis (EDA)
+
+- Identified constant sensors and examined sensor variability.
+- Analysed sensor distributions using descriptive statistics and visualizations.
+- Examined correlations between sensor measurements.
+- Visualised sensor behaviour across selected engines.
+- Investigated relationships between sensor readings and Remaining Useful Life (RUL).
+- Analysed sensor distributions across different failure stages.
+- Identified a preliminary set of potentially useful sensors.
+
+### Phase 3 – Feature Engineering
+
+- Calculated RUL for every training observation using engine-specific maximum operating cycles.
+- Verified RUL calculations for selected engines.
+- Created a binary failure-risk target using an RUL threshold of 30 cycles.
+- Analysed the failure-risk class distribution.
+- Generated rolling mean features using a window size of 5.
+- Generated rolling standard deviation features using a window size of 5.
+- Created sensor trend features using first-order differences.
+- Prepared a preliminary set of 51 candidate features for model development.
+
+**Note:** Feature selection is preliminary and will be further evaluated during model development.
 
 ## Planned Machine Learning Models
 
@@ -117,7 +140,9 @@ Intelligent-Predictive-Maintenance/
 
 ## Project Status
 
-Currently in development. The project will be updated progressively as each phase is completed, including EDA findings, feature engineering, model evaluation, and deployment.
+Currently in development. Phases 1–3 have been completed, covering data understanding, exploratory data analysis, and preliminary feature engineering. The next stage focuses on data preparation and validation before proceeding to machine learning model development.
+
+The project will be updated progressively as each phase is completed, including model evaluation, explainability, and deployment.
 
 ## License
 
